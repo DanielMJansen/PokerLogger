@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokerLogger.Domain", "PokerLogger.Domain\PokerLogger.Domain.csproj", "{DBCB0714-E3B6-4026-AB67-01C53823CA50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokerLogger.Application", "PokerLogger.Application\PokerLogger.Application.csproj", "{B6121125-F236-4DD5-B788-A7635993DC29}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokerLogger.Infrastructure", "PokerLogger.Infrastructure\PokerLogger.Infrastructure.csproj", "{BFADF14C-6705-4ED9-ADF5-736D0AB8FB52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PokerLogger.API", "PokerLogger.API\PokerLogger.API.csproj", "{6AFE148F-401F-42E0-A580-C2C9B0F9BF23}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBCB0714-E3B6-4026-AB67-01C53823CA50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBCB0714-E3B6-4026-AB67-01C53823CA50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBCB0714-E3B6-4026-AB67-01C53823CA50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBCB0714-E3B6-4026-AB67-01C53823CA50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6121125-F236-4DD5-B788-A7635993DC29}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6121125-F236-4DD5-B788-A7635993DC29}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6121125-F236-4DD5-B788-A7635993DC29}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6121125-F236-4DD5-B788-A7635993DC29}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFADF14C-6705-4ED9-ADF5-736D0AB8FB52}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFADF14C-6705-4ED9-ADF5-736D0AB8FB52}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFADF14C-6705-4ED9-ADF5-736D0AB8FB52}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFADF14C-6705-4ED9-ADF5-736D0AB8FB52}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AFE148F-401F-42E0-A580-C2C9B0F9BF23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AFE148F-401F-42E0-A580-C2C9B0F9BF23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AFE148F-401F-42E0-A580-C2C9B0F9BF23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AFE148F-401F-42E0-A580-C2C9B0F9BF23}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
